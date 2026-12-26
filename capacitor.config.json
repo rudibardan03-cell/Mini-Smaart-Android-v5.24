@@ -1,0 +1,9 @@
+{
+  "appId": "com.minismaart.audio",
+  "appName": "Mini-Smaart",
+  "webDir": "www",
+  "backgroundColor": "#050b20",
+  "server": {
+    "androidScheme": "https"
+  }
+}
